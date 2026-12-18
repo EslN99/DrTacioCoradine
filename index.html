@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Tácio Coradine · Neurologista em São Paulo · Distúrbios do Movimento</title>
+<meta name="description" content="Neurologista em São Paulo especializado em distúrbios do movimento: Parkinson, tremores, distonias, toxina botulínica e programação de DBS. Consultas sem pressa. CRM-SP 211495 · RQE 127256.">
+<link rel="icon" href="assets/logo-tc.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+.faq,.faq summary > span:first-child{min-width:0}
+body{margin:0;background:#FFFFFF;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:#1486A5}a:hover{color:#0D5A70}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1486A5;outline-offset:3px}
+section[id]{scroll-margin-top:24px}
+.menu-btn{display:none;width:44px;height:44px;border:0;border-radius:50%;background:#0D5A70;color:#FFFFFF;align-items:center;justify-content:center;cursor:pointer}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq .faq-plus{transition:transform .2s ease}
+details.faq[open] .faq-plus{transform:rotate(45deg)}
+@media (max-width: 960px){
+.chip-left{left:12px !important;right:auto !important;bottom:16px !important}
+.chip-right{right:12px !important;bottom:100px !important;top:auto !important}
+.h2-64{font-size:48px !important}
+.cards6{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+@media (max-width: 760px){
+.socket{display:none !important}
+.socket-pad{padding:0 !important;margin:0 !important}
+.quad{grid-template-columns:minmax(0,1fr) !important}
+.quad > *{grid-column:auto !important;grid-row:auto !important}
+.hero{padding:10px !important}
+.hero > div{border-radius:28px !important}
+.notch-b{max-width:72%;padding-top:10px !important}
+.notch-b > div:last-child{padding:10px 14px 10px 10px !important;border-radius:20px !important;gap:10px !important}
+.notch-b > div:last-child > span:first-child{width:34px !important;height:34px !important;flex:none}
+.notch-b > div:last-child > span:last-child{font-size:13px !important}
+.menu-btn{width:44px !important;height:44px !important}
+.topbar{width:calc(100% - 128px) !important;min-width:220px;padding:8px 8px 10px 14px !important;flex-wrap:nowrap !important;border-radius:0 0 24px 24px !important}
+.topbar > div:nth-child(1){left:-24px !important;width:24px !important;height:24px !important;background:radial-gradient(circle at 0 100%, transparent 23.5px, #FFFFFF 24px) !important}
+.topbar > div:nth-child(2){right:-24px !important;width:24px !important;height:24px !important;background:radial-gradient(circle at 100% 100%, transparent 23.5px, #FFFFFF 24px) !important}
+.nav-links{display:none !important;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;gap:4px !important;background:#FFFFFF;border-radius:20px;padding:12px;box-shadow:0 16px 40px rgba(15,46,56,.25)}
+.nav-links.open{display:flex !important}
+.nav-links a{padding:12px 14px;border-radius:12px}
+.btn-top{display:none}
+.menu-btn{display:flex}
+.hero-inner{padding:104px 20px 84px !important;gap:32px !important}
+.hero-brain{width:440px !important;right:-120px !important;top:280px !important;transform:none !important}
+.lead{font-size:20px !important}
+.h2-44{font-size:30px !important}
+.h2-64{font-size:38px !important}
+.pad-lg{padding:28px 22px !important}
+.sub3{grid-template-columns:minmax(0,1fr) !important}
+.cards6{grid-template-columns:minmax(0,1fr) !important;gap:60px !important}
+.cards6 > div{padding:52px 22px 26px !important;border-radius:30px !important}
+.procs{grid-template-columns:minmax(0,1fr) !important}
+.procs > a{justify-self:stretch}
+.procs > div:nth-child(3){order:4}
+.cond-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:8px !important}
+.cond-grid > div{padding:6px !important;gap:8px !important}
+.cond-grid img{width:44px !important;height:44px !important}
+.cond-grid span{font-size:13px !important}
+.blog-row{flex-direction:column}
+.blog-thumb{width:100% !important;aspect-ratio:16/9 !important}
+.faq-row{gap:12px !important}
+.faq-row > div:first-child{width:22px !important}
+details.faq summary{padding:18px 16px 18px 20px !important}
+details.faq p{padding:0 20px 18px !important}
+}
+
+/* ---- 05 cards empilhados no mesmo lugar ---- */
+.steps-sec{margin:0 16px}
+#consultorio{margin-top:40px !important;margin-bottom:40px !important}
+.steps-box{max-width:1232px;margin:0 auto;background:#EEF6F4;border-radius:40px;padding:56px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.steps-head{display:flex;flex-direction:column;gap:16px}
+.steps-dots{display:flex;gap:8px;margin:4px 0}
+.steps-dots span{width:10px;height:10px;border-radius:999px;background:#9FC4BC;transition:width .3s ease,background .3s ease}
+.steps-dots span.on{width:32px;background:#0D5A70}
+.steps-stage{display:flex;flex-direction:column;gap:16px}
+.step{min-height:380px;border-radius:32px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 20px 50px rgba(15,46,56,.12);transform-origin:50% 100%}
+/* com JS: a seção trava e os cards ocupam o mesmo lugar */
+.js-steps .steps-pin{position:sticky;top:16px}
+.js-steps .steps-box{width:100%}
+.js-steps .steps-stage{position:relative;height:400px;display:block;border-radius:32px;overflow:hidden}
+.js-steps .step{position:absolute;inset:0;min-height:0;will-change:transform}
+/* ---- avaliações ---- */
+.rev-viewport{overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;padding:4px 0}
+.rev-viewport.drag{cursor:grabbing}
+.rev-track{display:flex;gap:16px;width:max-content;padding-left:40px;will-change:transform}
+.rev{margin:0;width:340px;flex:none;background:#EEF6F4;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:16px;min-height:230px}
+/* ---- botão flutuante ---- */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:50;width:60px;height:60px;border-radius:50%;background:#0D5A70;color:#FFFFFF;display:grid;place-items:center;padding:0;text-decoration:none;box-shadow:0 14px 34px rgba(15,46,56,.35);transition:transform .25s ease,background .25s ease}
+.wa-float > *{grid-area:1/1}
+.wa-float svg{display:block}
+.wa-float:hover{background:#1486A5;color:#FFFFFF;transform:translateY(-3px)}
+.wa-label{font-family:Inter,system-ui,sans-serif;position:absolute;right:calc(100% + 12px);top:50%;transform:translate(8px,-50%);background:#0F2E38;color:#FFFFFF;font-weight:600;font-size:14px;padding:10px 14px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease}
+.wa-float:hover .wa-label,.wa-float:focus-visible .wa-label{opacity:1;transform:translate(0,-50%)}
+.wa-ring{position:absolute;inset:0;border-radius:50%;border:2px solid #1486A5;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.35)}}
+/* ---- mapa ---- */
+.map-box{position:relative;background-color:#C2DFD8;background-image:linear-gradient(#B3D5CD 2px,transparent 2px),linear-gradient(90deg,#B3D5CD 2px,transparent 2px);background-size:56px 56px;animation:pan 18s linear infinite}
+@keyframes pan{to{background-position:56px 56px,56px 56px}}
+.map-loader{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#0D5A70;font-size:14px;font-weight:600}
+.map-pin{width:52px;height:52px;border-radius:50% 50% 50% 0;background:#0D5A70;transform:rotate(-45deg);position:relative;animation:hop 1.6s ease-in-out infinite;box-shadow:0 10px 24px rgba(15,46,56,.25)}
+.map-pin::after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:#C2DFD8;top:17px;left:17px}
+.map-shadow{width:46px;height:12px;border-radius:50%;background:rgba(13,90,112,.25);animation:shadow 1.6s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:rotate(-45deg) translate(0,0)}50%{transform:rotate(-45deg) translate(7px,-7px)}}
+@keyframes shadow{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.7);opacity:.6}}
+.map-frame{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transform:scale(1.06);transition:opacity .9s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.map-frame.ok{opacity:1;transform:none}
+/* ---- blog mobile ---- */
+/* ---- movimento ---- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.lift{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease}
+.lift:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(15,46,56,.14)}
+.hero-inner > div > *{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero-inner > div > *:nth-child(2){animation-delay:.08s}.hero-inner > div > *:nth-child(3){animation-delay:.16s}.hero-inner > div > *:nth-child(4){animation-delay:.24s}.hero-inner > div > *:nth-child(5){animation-delay:.32s}.hero-inner > div > *:nth-child(6){animation-delay:.4s}
+.hero-brain{animation:drift 14s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translateY(-50%) rotate(0deg)}50%{transform:translateY(-53%) rotate(4deg)}}
+@media (max-width: 960px){
+.steps-box{grid-template-columns:minmax(0,1fr);gap:24px;padding:40px 32px}
+}
+@media (max-width: 760px){
+.steps-sec{margin:0 10px}
+.steps-box{padding:28px 18px;border-radius:32px;gap:18px}
+.steps-head p{display:none}
+.steps-head > a{display:none}
+.js-steps .steps-stage{height:340px}
+.step{padding:26px 22px;min-height:300px}
+#sobre{padding:24px 10px !important}
+#tratamentos{padding:8px 16px 28px !important}
+#disturbios{padding:8px 16px 28px !important}
+#consultorio{margin:28px 10px !important}
+#consultorio > .quad{padding:10px !important;gap:10px !important}
+#consultorio > .quad > div:first-child{padding:28px 24px !important}
+#duvidas{padding:0 16px 28px !important}
+#blog{padding:0 16px 28px !important}
+#contato{padding:56px 10px 28px !important}
+.step h3{font-size:28px !important}
+.step > div:first-child > span:first-child{font-size:64px !important}
+.rev{width:280px}
+.rev-track{padding-left:20px}
+#avaliacoes > div:first-child{padding:0 20px !important}
+.wa-float{right:16px;bottom:16px;width:56px;height:56px}.wa-label{display:none}
+.map-box{min-height:300px !important}
+.blog-feat{padding:10px !important;border-radius:28px !important}
+.blog-feat > img{aspect-ratio:16/10 !important;border-radius:20px !important}
+.blog-feat > div{padding:16px 10px 10px !important;gap:8px !important}
+.blog-feat > div > span:nth-child(2){font-size:21px !important}
+.blog-feat > div > span:nth-child(3){font-size:14px !important}
+.blog-side{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px !important}
+.blog-row{flex-direction:column !important;padding:8px !important;gap:8px !important;border-radius:22px !important}
+.blog-thumb{width:100% !important;aspect-ratio:1/1 !important;border-radius:16px !important}
+.blog-row > div{padding:2px 4px 6px !important;gap:6px !important}
+.blog-row > div > span:nth-child(1){font-size:10.5px !important;padding:4px 9px !important}
+.blog-row > div > span:nth-child(2){font-size:14px !important;line-height:1.25 !important}
+.blog-row > div > span:nth-child(3){display:none}
+.blog-row > div > span:nth-child(4){font-size:13px !important}
+}
+@media (prefers-reduced-motion: reduce){
+*,*::before,*::after{animation:none !important;transition:none !important}
+.rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<main>
+<div style="width: 100%; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #0F2E38">
+
+  <!-- 01 HERO: moldura com recorte do menu flutuante -->
+  <section class="hero" style="padding: 16px">
+    <div style="position: relative; background: #0D5A70; border-radius: 40px; overflow: hidden">
+      <img src="assets/cerebro.png" alt="" aria-hidden="true" class="hero-brain" style="position: absolute; right: -40px; top: 50%; transform: translateY(-50%); width: 860px; opacity: 0.26; pointer-events: none">
+
+      <div class="topbar" style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: min(92%, 920px); background: #FFFFFF; border-radius: 0 0 32px 32px; padding: 14px 20px 16px 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; z-index: 2">
+        <div style="position: absolute; top: 0; left: -32px; width: 32px; height: 32px; background: radial-gradient(circle at 0 100%, transparent 31.5px, #FFFFFF 32px)"></div>
+        <div style="position: absolute; top: 0; right: -32px; width: 32px; height: 32px; background: radial-gradient(circle at 100% 100%, transparent 31.5px, #FFFFFF 32px)"></div>
+        <div style="display: flex; align-items: center; gap: 10px">
+          <img src="assets/logo-tc.png" alt="Monograma TC" style="width: 40px; height: 40px; object-fit: contain">
+        </div>
+        <nav id="menu" class="nav-links" aria-label="Principal" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500">
+          <a href="#sobre" style="color: #0F2E38; text-decoration: none">Sobre</a>
+          <a href="#tratamentos" style="color: #0F2E38; text-decoration: none">Tratamentos</a>
+          <a href="#disturbios" style="color: #0F2E38; text-decoration: none">Distúrbios do movimento</a>
+          <a href="#consultorio" style="color: #0F2E38; text-decoration: none">Consultório</a>
+        </nav>
+        <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="background: #0D5A70; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 14px; padding: 13px 20px; border-radius: 999px; white-space: nowrap" class="btn-top">Agendar consulta</a>
+        <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg></button>
+      </div>
+
+      <div class="hero-inner" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 156px 48px 112px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+        <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 24px">
+          <span style="align-self: flex-start; border: 1px solid #C2DFD8; color: #C2DFD8; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase">Neurologista · São Paulo</span>
+          <h1 style="margin: 0; font-family: Sora, sans-serif; font-weight: 800; font-size: clamp(48px, 6.4vw, 92px); line-height: 0.95; letter-spacing: -0.04em; color: #C2DFD8">Dr. Tácio<br>Coradine</h1>
+          <p style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.25; letter-spacing: -0.02em; color: #FFFFFF; max-width: 520px" class="lead">Neurologia especializada em distúrbios do movimento, com tempo e atenção para o seu caso.</p>
+          <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #D9ECE8; max-width: 480px">Consultas sem pressa, diagnóstico preciso e tratamento baseado em evidências para Parkinson, tremores, distonias e outras alterações motoras.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center">
+            <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="background: #FFFFFF; color: #0D5A70; text-decoration: none; font-family: Sora, sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.02em; padding: 18px 28px; border-radius: 18px">AGENDAR PELO WHATSAPP</a>
+            <a href="#tratamentos" style="color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 18px 8px">Ver tratamentos →</a>
+          </div>
+          <span style="font-size: 13px; color: #C2DFD8">CRM-SP 211495 · RQE 127256</span>
+        </div>
+        <div style="flex: 1 1 380px; max-width: 440px; position: relative">
+          <img src="assets/dr-tacio-hero.jpg" alt="Dr. Tácio Coradine de jaleco, braços cruzados" style="width: 100%; aspect-ratio: 4 / 5; border-radius: 32px; background: #C2DFD8; display: block; object-fit: cover; object-position: 50% 15%">
+          <div class="chip-left" style="position: absolute; left: -48px; bottom: 56px; display: flex; align-items: center; gap: 12px; background: rgba(15, 46, 56, 0.9); border: 1px solid rgba(194, 223, 216, 0.45); border-radius: 22px; padding: 14px 20px 14px 14px; color: #FFFFFF; font-size: 15px; line-height: 1.4">
+            <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex: none">+</span>
+            <span>Contato direto com o médico<br>Atendimento individualizado</span>
+          </div>
+          <div class="chip-right" style="position: absolute; right: -20px; bottom: 150px; background: #FFFFFF; border-radius: 20px; padding: 14px 18px; font-size: 14px; line-height: 1.35; color: #0F2E38; box-shadow: 0 12px 32px rgba(15, 46, 56, 0.25)">
+            <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 22px; color: #0D5A70">Sem pressa</span><br>tempo para ouvir você
+          </div>
+        </div>
+      </div>
+
+      <div style="position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 96px; height: 48px; background: #FFFFFF; border-radius: 28px 28px 0 0; display: flex; align-items: center; justify-content: center">
+        <div style="position: absolute; bottom: 0; left: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 0 0, transparent 27.5px, #FFFFFF 28px)"></div>
+        <div style="position: absolute; bottom: 0; right: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 100% 0, transparent 27.5px, #FFFFFF 28px)"></div>
+        <a href="#sobre" aria-label="Rolar para a próxima seção" style="display: flex; color: #0D5A70; padding: 10px">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 SOBRE: grade encaixada -->
+  <section id="sobre" style="max-width: 1232px; margin: 0 auto; padding: 40px 16px 24px">
+    <div class="quad" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px">
+
+      <div style="grid-column: span 5; grid-row: span 2; position: relative; min-height: 420px; border-radius: 36px; overflow: hidden; background: #C2DFD8">
+        <img src="assets/dr-tacio-blazer.jpg" alt="Dr. Tácio Coradine de blazer azul, sentado à mesa com caneta" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%">
+        <div class="notch-b" style="position: absolute; left: 0; bottom: 0; background: #FFFFFF; border-top-right-radius: 28px; padding: 14px 22px 0 0">
+          <div style="position: absolute; top: -28px; left: 0; width: 28px; height: 28px; background: radial-gradient(circle at 100% 0, transparent 27.5px, #FFFFFF 28px)"></div>
+          <div style="position: absolute; bottom: 0; right: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 100% 0, transparent 27.5px, #FFFFFF 28px)"></div>
+          <div style="display: flex; align-items: center; gap: 12px; background: #0D5A70; color: #FFFFFF; border-radius: 22px; padding: 14px 20px 14px 14px">
+            <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg></span>
+            <span style="font-size: 14px; line-height: 1.35"><span style="font-family: Sora, sans-serif; font-weight: 600">Fellow em Distúrbios do Movimento</span><br><span style="color: #C2DFD8">UNIFESP</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="pad-lg" style="grid-column: span 7; position: relative; background: #0D5A70; border-radius: 36px; padding: 44px 48px; color: #FFFFFF; display: flex; flex-direction: column; gap: 16px">
+        <div class="socket" style="position: absolute; top: 0; right: 0; width: 120px; height: 120px; background: #FFFFFF; border-bottom-left-radius: 28px; padding: 0 0 12px 12px; box-sizing: border-box">
+          <div style="width: 100%; height: 100%; background: #EEF6F4; border-radius: 24px; display: flex; align-items: center; justify-content: center"><img src="assets/logo-tc.png" alt="Monograma TC" style="width: 60px; height: 60px; object-fit: contain"></div>
+          <div style="position: absolute; top: 0; left: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 0 100%, transparent 27.5px, #FFFFFF 28px)"></div>
+          <div style="position: absolute; bottom: -28px; right: 0; width: 28px; height: 28px; background: radial-gradient(circle at 0 100%, transparent 27.5px, #FFFFFF 28px)"></div>
+        </div>
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: #C2DFD8">CRM-SP 211495 · RQE 127256</span>
+        <h2 class="socket-pad" style="margin: 0; padding-right: 120px; font-family: Sora, sans-serif; font-size: 40px; line-height: 1.06; letter-spacing: -0.03em; font-weight: 700">Cuidado neurológico com tempo e individualidade</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9ECE8">Capixaba, criado em Alagoas e formado em neurologia em São Paulo. Médico pela UFAL, com residência em Neurologia e especialização (fellow) em Distúrbios do Movimento pela UNIFESP.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9ECE8">Tenho experiência em terapias avançadas para Doença de Parkinson, tremores e distonias, incluindo aplicação de toxina botulínica e programação de DBS.</p>
+      </div>
+
+      <div style="grid-column: span 7; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px" class="sub3">
+        <div style="background: #C2DFD8; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+          <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 14px; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c3 2 9 2 12 0v-5"></path><path d="M22 9v6"></path></svg></span>
+          <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em">UFAL</span>
+          <span style="font-size: 14px; line-height: 1.45; color: #2E4E57">Graduação em Medicina pela Universidade Federal de Alagoas</span>
+        </div>
+        <div style="background: #EEF6F4; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+          <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 14px; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M12 8v8M8 12h8"></path></svg></span>
+          <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em">UNIFESP</span>
+          <span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Residência em Neurologia e fellow em Distúrbios do Movimento</span>
+        </div>
+        <div style="background: #EEF6F4; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+          <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 14px; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg></span>
+          <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em">ABN</span>
+          <span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Título de especialista pela Associação Brasileira de Neurologia</span>
+        </div>
+      </div>
+
+      <div style="grid-column: span 3; background: #EEF6F4; border-radius: 24px; padding: 24px; display: flex; gap: 14px; align-items: flex-start">
+        <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.01em">Consulta sem pressa</span><span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Tempo para ouvir, examinar e explicar.</span></span>
+      </div>
+      <div style="grid-column: span 3; background: #EEF6F4; border-radius: 24px; padding: 24px; display: flex; gap: 14px; align-items: flex-start">
+        <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.01em">Contato direto</span><span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Disponibilidade e acesso ao médico.</span></span>
+      </div>
+      <div style="grid-column: span 3; background: #EEF6F4; border-radius: 24px; padding: 24px; display: flex; gap: 14px; align-items: flex-start">
+        <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.01em">Diagnóstico preciso</span><span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Olhar treinado em alterações motoras.</span></span>
+      </div>
+      <div style="grid-column: span 3; background: #EEF6F4; border-radius: 24px; padding: 24px; display: flex; gap: 14px; align-items: flex-start">
+        <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 21a2 2 0 0 1 2-2h13v2"></path><path d="M9 8h6"></path></svg></span>
+        <span style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.01em">Baseado em evidências</span><span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Condutas atualizadas e coerentes.</span></span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 03 TRATAMENTOS: cards com mordida -->
+  <section id="tratamentos" style="max-width: 1232px; margin: 0 auto; padding: 16px 16px 32px; display: flex; flex-direction: column; gap: 60px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 12px">
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #0D5A70; font-weight: 600">03 · Tratamentos</span>
+        <h2 class="h2-44" style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 700">O que eu trato</h2>
+      </div>
+      <p style="margin: 0; max-width: 380px; font-size: 16px; line-height: 1.55; color: #3F5F68">Diagnóstico preciso, acompanhamento clínico e condutas baseadas em evidências para condições neurológicas variadas.</p>
+    </div>
+    <div class="cards6" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px 24px">
+      <div style="position: relative; background: #0D5A70; color: #FFFFFF; border-radius: 36px; padding: 58px 28px 30px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+        <div aria-hidden="true" style="position: absolute; top: -46px; left: 50%; transform: translateX(-50%); width: 92px; height: 92px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3"></path><path d="M10 14v2a5 5 0 0 0 10 0v-3"></path><circle cx="20" cy="11" r="2"></circle></svg></span></div>
+        <span style="align-self: center; margin-bottom: 4px; background: #C2DFD8; color: #0D5A70; border-radius: 999px; padding: 5px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.04em">Por onde começar</span><span style="font-family: Sora, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.02em">Consulta neurológica</span><span style="font-size: 15px; line-height: 1.5; color: #D9ECE8">Avaliação completa de qualquer queixa neurológica, com tempo para ouvir você e examinar com calma.</span>
+      </div>
+      <div style="position: relative; background: #C2DFD8; color: #0F2E38; border-radius: 36px; padding: 58px 28px 30px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+        <div aria-hidden="true" style="position: absolute; top: -46px; left: 50%; transform: translateX(-50%); width: 92px; height: 92px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12"></path><path d="M11 11.5V4a1.5 1.5 0 0 1 3 0v7.5"></path><path d="M14 11.5V5.5a1.5 1.5 0 0 1 3 0V13"></path><path d="M17 9.5a1.5 1.5 0 0 1 3 0V15a7 7 0 0 1-7 7h-1a7 7 0 0 1-5.6-2.8L3.5 15.4a1.6 1.6 0 0 1 2.4-2.1L8 15"></path></svg></span></div>
+        <span style="font-family: Sora, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.02em">Doença de Parkinson</span><span style="font-size: 15px; line-height: 1.5; color: #2E4E57">Lentidão, rigidez e tremor de repouso. Diagnóstico, ajuste de medicações e terapias avançadas.</span>
+      </div>
+      <div style="position: relative; background: #EEF6F4; color: #0F2E38; border-radius: 36px; padding: 58px 28px 30px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+        <div aria-hidden="true" style="position: absolute; top: -46px; left: 50%; transform: translateX(-50%); width: 92px; height: 92px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h3l2-6 3 12 3-9 2 6 2-3h5"></path></svg></span></div>
+        <span style="font-family: Sora, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.02em">Tremores e outros distúrbios do movimento</span><span style="font-size: 15px; line-height: 1.5; color: #3F5F68">Tremor essencial, distonias, espasmo hemifacial e outras alterações dos movimentos.</span>
+      </div>
+      <div style="position: relative; background: #C2DFD8; color: #0F2E38; border-radius: 36px; padding: 58px 28px 30px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+        <div aria-hidden="true" style="position: absolute; top: -46px; left: 50%; transform: translateX(-50%); width: 92px; height: 92px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 13.5h6L10 22l8-11.5h-6z"></path></svg></span></div>
+        <span style="font-family: Sora, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.02em">Dor de cabeça</span><span style="font-size: 15px; line-height: 1.5; color: #2E4E57">Dores de cabeça frequentes ou intensas, com investigação da causa e plano de tratamento.</span>
+      </div>
+      <div style="position: relative; background: #EEF6F4; color: #0F2E38; border-radius: 36px; padding: 58px 28px 30px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+        <div aria-hidden="true" style="position: absolute; top: -46px; left: 50%; transform: translateX(-50%); width: 92px; height: 92px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.5 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"></path><path d="M7 12h3l1.5-3 2 6 1.5-3h2"></path></svg></span></div>
+        <span style="font-family: Sora, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.02em">AVC</span><span style="font-size: 15px; line-height: 1.5; color: #3F5F68">Prevenção, investigação e acompanhamento após o acidente vascular cerebral.</span>
+      </div>
+      <div style="position: relative; background: #C2DFD8; color: #0F2E38; border-radius: 36px; padding: 58px 28px 30px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+        <div aria-hidden="true" style="position: absolute; top: -46px; left: 50%; transform: translateX(-50%); width: 92px; height: 92px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 64px; height: 64px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span></div>
+        <span style="font-family: Sora, sans-serif; font-size: 21px; font-weight: 700; letter-spacing: -0.02em">Queixas de memória e esquecimentos</span><span style="font-size: 15px; line-height: 1.5; color: #2E4E57">Avaliação de esquecimentos e mudanças na memória, com investigação das causas.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 DISTÚRBIOS DO MOVIMENTO: grade encaixada -->
+  <section id="disturbios" style="max-width: 1232px; margin: 0 auto; padding: 16px 16px 40px; display: flex; flex-direction: column; gap: 36px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px 48px; padding: 0 16px">
+      <div style="display: flex; flex-direction: column; gap: 14px; flex: 1 1 520px">
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: #0D5A70">04 · Subespecialidade</span>
+        <h2 class="h2-64" style="margin: 0; font-family: Sora, sans-serif; font-size: 64px; line-height: 0.98; letter-spacing: -0.045em; font-weight: 800">Distúrbios do<br><span style="color: #1486A5">Movimento</span></h2>
+      </div>
+      <p style="margin: 0; flex: 1 1 380px; max-width: 460px; font-size: 17px; line-height: 1.6; color: #3F5F68">Área da neurologia dedicada às condições que mudam a forma como o corpo se move. Exige olhar treinado para o diagnóstico e domínio de terapias avançadas.</p>
+    </div>
+
+    <div class="quad" style="display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px">
+      <div class="pad-lg" style="grid-column: span 7; position: relative; background: #0D5A70; border-radius: 36px; padding: 44px 48px; color: #FFFFFF; display: flex; flex-direction: column; gap: 16px">
+        <div class="socket" style="position: absolute; top: 0; right: 0; width: 130px; height: 130px; background: #FFFFFF; border-bottom-left-radius: 28px; padding: 0 0 12px 12px; box-sizing: border-box">
+          <div style="width: 100%; height: 100%; background: #EEF6F4; border-radius: 24px; display: flex; align-items: center; justify-content: center"><img src="assets/cerebro.png" alt="" aria-hidden="true" style="width: 84px; height: 84px; object-fit: contain"></div>
+          <div style="position: absolute; top: 0; left: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 0 100%, transparent 27.5px, #FFFFFF 28px)"></div>
+          <div style="position: absolute; bottom: -28px; right: 0; width: 28px; height: 28px; background: radial-gradient(circle at 0 100%, transparent 27.5px, #FFFFFF 28px)"></div>
+        </div>
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: #C2DFD8">O que são</span>
+        <h3 class="socket-pad" style="margin: 0; padding-right: 130px; font-family: Sora, sans-serif; font-size: 36px; line-height: 1.08; letter-spacing: -0.03em; font-weight: 700">Quando o movimento sai do controle, a rotina inteira sente.</h3>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9ECE8">Tremores, lentidão, rigidez e contrações involuntárias afetam tarefas simples como escrever, se vestir ou caminhar.</p>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9ECE8">Com diagnóstico preciso e tratamento certo, é possível recuperar qualidade de vida.</p>
+      </div>
+
+      <div style="grid-column: span 5; grid-row: span 2; position: relative; min-height: 460px; border-radius: 36px; overflow: hidden; background: #C2DFD8">
+        <img src="assets/dr-tacio-jaleco.jpg" alt="Dr. Tácio Coradine de jaleco, sentado à mesa com caneta" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 17%">
+        <div class="notch-b" style="position: absolute; right: 0; bottom: 0; background: #FFFFFF; border-top-left-radius: 28px; padding: 14px 0 0 14px">
+          <div style="position: absolute; top: -28px; right: 0; width: 28px; height: 28px; background: radial-gradient(circle at 0 0, transparent 27.5px, #FFFFFF 28px)"></div>
+          <div style="position: absolute; bottom: 0; left: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 0 0, transparent 27.5px, #FFFFFF 28px)"></div>
+          <div style="display: flex; align-items: center; gap: 12px; background: #0D5A70; color: #FFFFFF; border-radius: 22px; padding: 14px 20px 14px 14px">
+            <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 12px; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg></span>
+            <span style="font-size: 14px; line-height: 1.35"><span style="font-family: Sora, sans-serif; font-weight: 600">Fellow em Distúrbios do Movimento</span><br><span style="color: #C2DFD8">UNIFESP</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="procs" style="grid-column: span 7; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+        <div style="background: #C2DFD8; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+          <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 14px; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4"></path><path d="M17 7l3-3"></path><path d="M19 9L9 19l-4 1 1-4L16 6z"></path><path d="M13 9l2 2"></path><path d="M10 12l2 2"></path></svg></span>
+          <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.02em">Toxina botulínica</span>
+          <span style="font-size: 14px; line-height: 1.45; color: #2E4E57">Aplicação para distonia, espasmo hemifacial e outras contrações involuntárias.</span>
+        </div>
+        <div style="background: #EEF6F4; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+          <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 14px; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="M12 15v3a3 3 0 0 0 3 3h3"></path><rect x="17" y="18" width="5" height="4" rx="1"></rect><path d="M10 8l2 2 2-3"></path></svg></span>
+          <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.02em">Programação de DBS</span>
+          <span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Ajuste do estimulador cerebral profundo para controlar os sintomas.</span>
+        </div>
+        <div style="background: #EEF6F4; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+          <span style="font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: #0D5A70">Também trato</span>
+          <span style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px">Distonia</span><span style="background: #FFFFFF; border-radius: 999px; padding: 8px 14px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px">Espasmo hemifacial</span></span>
+          <span style="font-size: 14px; line-height: 1.45; color: #3F5F68">Contrações involuntárias no pescoço, nas mãos ou de um lado do rosto.</span>
+        </div>
+        <a href="http://lattes.cnpq.br/" data-lattes="" target="_blank" rel="noopener" style="align-self: start; display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #FFFFFF; border: 1.5px solid #0D5A70; color: #0D5A70; text-decoration: none; border-radius: 999px; padding: 8px 8px 8px 22px; font-weight: 600; font-size: 15px">Veja meu currículo Lattes<span aria-hidden="true" style="width: 38px; height: 38px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></a>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 18px; padding-top: 8px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px 32px; padding: 0 16px">
+        <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em">Principais condições tratadas</span>
+        <span style="max-width: 460px; font-size: 15px; line-height: 1.5; color: #3F5F68">Doenças que alteram o movimento do corpo e pedem avaliação com especialista.</span>
+      </div>
+      <div class="cond-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px">
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-04.jpg" alt="Mãos de idoso amparadas por outra pessoa" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">01</span>Doença de Parkinson</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-03.jpg" alt="Mãos de idoso apoiadas em uma bengala" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">02</span>Parkinsonismos atípicos</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-11.jpg" alt="Mão segurando uma peça de quebra-cabeça" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">03</span>Tremor essencial</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-10.jpg" alt="Pescoço e ombro de uma mulher" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">04</span>Distonias</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-08.jpg" alt="Idoso sorrindo de mãos dadas" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">05</span>Espasmo hemifacial</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-05.jpg" alt="Ilustração de neurônios" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">06</span>Coreias e Huntington</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-01.jpg" alt="Peça anatômica de cérebro" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">07</span>Tiques e Tourette</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-12.jpg" alt="Ressonância magnética do cérebro" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">08</span>Mioclonias</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-06.jpg" alt="Mão apoiando o ombro de um idoso" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">09</span>Ataxias</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-07.jpg" alt="Pernas de uma pessoa sentada" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">10</span>Pernas inquietas</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-02.jpg" alt="Idoso montando um quebra-cabeça" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">11</span>Discinesias por medicamentos</span>
+        </div>
+        <div style="background: #FFFFFF; border: 1.5px solid #C2DFD8; border-radius: 18px; padding: 8px 14px 8px 8px; display: flex; align-items: center; gap: 12px">
+          <img src="assets/composicao-09.jpg" alt="Modelo de cérebro sobre livros" style="width: 60px; height: 60px; flex: none; border-radius: 12px; background: #EEF6F4; display: block; object-fit: cover">
+          <span style="display: flex; flex-direction: column; gap: 2px; font-family: Sora, sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; letter-spacing: -0.01em"><span style="font-size: 11px; color: #1486A5">12</span>Doença de Wilson</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 COMO FUNCIONA: seção trava e os cards se empilham no mesmo lugar -->
+  <section id="como-funciona" class="steps-sec">
+    <div class="steps-pin">
+      <div class="steps-box">
+        <div class="steps-head">
+          <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #0D5A70; font-weight: 600">05 · Como funciona</span>
+          <h2 class="h2-44" style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 700">Sua consulta, passo a passo</h2>
+          <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F5F68; max-width: 420px">Do primeiro contato ao acompanhamento, cada etapa é pensada para você entender o seu caso e se sentir seguro.</p>
+          <div class="steps-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="align-self: flex-start; background: #0D5A70; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 15px 24px; border-radius: 999px">Começar pelo passo 1 →</a>
+        </div>
+        <div class="steps-stage">
+        <article class="step" style="--i: 0; background: #FFFFFF; color: #0F2E38">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+            <span style="font-family: Sora, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; letter-spacing: -0.05em; color: #1486A5">01</span>
+            <span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 18px; background: #EEF6F4; color: #0D5A70; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg></span>
+          </div>
+          <div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3F5F68">Passo 1 de 4</span>
+            <h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05; letter-spacing: -0.03em">Agendamento</h3>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F5F68; max-width: 520px">Contato direto pelo WhatsApp, de segunda a sexta. Você escolhe o melhor horário e já tira as primeiras dúvidas.</p>
+          </div>
+        </article>
+        <article class="step" style="--i: 1; background: #C2DFD8; color: #0F2E38">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+            <span style="font-family: Sora, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; letter-spacing: -0.05em; color: #1486A5">02</span>
+            <span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 18px; background: #FFFFFF; color: #0D5A70; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v6a5 5 0 0 0 10 0V3"></path><path d="M10 14v2a5 5 0 0 0 10 0v-3"></path><circle cx="20" cy="11" r="2"></circle></svg></span>
+          </div>
+          <div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #2E4E57">Passo 2 de 4</span>
+            <h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05; letter-spacing: -0.03em">Avaliação</h3>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #2E4E57; max-width: 520px">Consulta sem pressa, centrada em você: escuta da sua história, exame neurológico completo e análise dos exames.</p>
+          </div>
+        </article>
+        <article class="step" style="--i: 2; background: #FFFFFF; color: #0F2E38">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+            <span style="font-family: Sora, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; letter-spacing: -0.05em; color: #1486A5">03</span>
+            <span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 18px; background: #EEF6F4; color: #0D5A70; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6a2 2 0 0 1 2 2v14H7V6a2 2 0 0 1 2-2z"></path><path d="M10 10h4M10 14h4"></path></svg></span>
+          </div>
+          <div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3F5F68">Passo 3 de 4</span>
+            <h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05; letter-spacing: -0.03em">Plano de cuidado</h3>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F5F68; max-width: 520px">Diagnóstico preciso e conduta baseada em evidências, explicada passo a passo para você decidir com segurança.</p>
+          </div>
+        </article>
+        <article class="step" style="--i: 3; background: #0D5A70; color: #FFFFFF">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+            <span style="font-family: Sora, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; letter-spacing: -0.05em; color: #C2DFD8">04</span>
+            <span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 18px; background: #1486A5; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"></path><path d="M21 4v5h-5"></path></svg></span>
+          </div>
+          <div style="margin-top: auto; display: flex; flex-direction: column; gap: 12px">
+            <span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D9ECE8">Passo 4 de 4</span>
+            <h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.05; letter-spacing: -0.03em">Acompanhamento</h3>
+            <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D9ECE8; max-width: 520px">Retornos periódicos para ajustar o tratamento à sua evolução, com contato direto com o médico.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 CONSULTÓRIO + 07 AVALIAÇÕES: quadriculado encaixado -->
+  <section id="consultorio" style="background: #0D5A70; border-radius: 40px; margin: 32px 16px 40px">
+    <div class="quad" style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+      <div style="grid-column: span 2; grid-row: span 2; background: #EEF6F4; border-radius: 28px; padding: 44px; display: flex; flex-direction: column; gap: 16px">
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #0D5A70; font-weight: 600">06 · Consultório</span>
+        <h2 class="h2-44" style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 700">Onde atendo</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3F5F68">Clínica Clinovi<br>Av. Paulista, 1048, 18º andar<br>Bela Vista, São Paulo · SP<br>CEP 01310-100</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paulista%2C+1048%2C+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener" style="margin-top: auto; align-self: flex-start; background: #0D5A70; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; padding: 15px 24px; border-radius: 999px">Como chegar →</a>
+      </div>
+      <div class="map-box" style="grid-column: span 2; grid-row: span 2; min-height: 360px; border-radius: 28px; overflow: hidden">
+        <div class="map-loader" aria-hidden="true"><span class="map-pin"></span><span class="map-shadow"></span><span>Carregando o mapa…</span></div>
+        <iframe class="map-frame" onload="this.classList.add('ok')" title="Mapa: Clínica Clinovi, Av. Paulista, 1048, São Paulo" src="https://www.google.com/maps?q=Av.+Paulista,+1048,+18%C2%BA+andar,+Bela+Vista,+S%C3%A3o+Paulo+-+SP,+01310-100&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div style="grid-column: span 2; background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; color: #3F5F68">Horários</span><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 18px">Segunda a sexta, das 08h às 19h</span><span style="font-size: 14px; line-height: 1.5; color: #3F5F68">Precisa de outro horário? Fale pelo WhatsApp e consulte a disponibilidade. Sábados sob demanda.</span></div>
+      <div style="background: #FFFFFF; border-radius: 28px; padding: 28px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; color: #3F5F68">Agendamento</span><a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="font-family: Sora, sans-serif; font-weight: 600; font-size: 18px; color: #0D5A70">WhatsApp →</a></div>
+      <div style="background: #EEF6F4; border-radius: 28px; display: flex; align-items: center; justify-content: center; min-height: 110px"><img src="assets/logo-tc.png" alt="Monograma TC" style="width: 64px; height: 64px; object-fit: contain"></div>
+      <div id="avaliacoes" style="grid-column: span 4; background: #FFFFFF; border-radius: 28px; padding: 36px 0 32px; display: flex; flex-direction: column; gap: 24px; overflow: hidden; min-width: 0">
+        <div style="padding: 0 40px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px">
+          <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #0D5A70; font-weight: 600">07 · Avaliações</span><span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em">O que dizem os pacientes</span></div>
+          <span style="font-size: 13px; color: #3F5F68">Arraste para o lado · cards de exemplo, substituir por avaliações reais</span>
+        </div>
+        <div class="rev-viewport" aria-label="Avaliações de pacientes">
+          <div class="rev-track">
+          <figure class="rev">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Consulta sem pressa. O médico ouviu toda a minha história e explicou cada passo do tratamento.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">A</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Saí da consulta entendendo o diagnóstico e com um plano claro para seguir.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">B</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Atendimento atencioso e contato direto para tirar dúvidas depois da consulta.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">C</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Explicação muito clara sobre a aplicação de toxina botulínica. Me senti seguro em todo o processo.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">D</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Ajustou meu tratamento com cuidado e acompanhamento próximo nos retornos.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">E</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Pontualidade, consultório confortável e um médico que realmente escuta.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">F</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev" aria-hidden="true">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Consulta sem pressa. O médico ouviu toda a minha história e explicou cada passo do tratamento.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">A</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev" aria-hidden="true">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Saí da consulta entendendo o diagnóstico e com um plano claro para seguir.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">B</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev" aria-hidden="true">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Atendimento atencioso e contato direto para tirar dúvidas depois da consulta.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">C</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev" aria-hidden="true">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Explicação muito clara sobre a aplicação de toxina botulínica. Me senti seguro em todo o processo.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">D</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev" aria-hidden="true">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Ajustou meu tratamento com cuidado e acompanhamento próximo nos retornos.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">E</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          <figure class="rev" aria-hidden="true">
+            <div style="display: flex; justify-content: space-between; align-items: center"><span role="img" aria-label="5 de 5 estrelas" style="display: flex; gap: 2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg><svg width="16" height="16" viewBox="0 0 24 24" fill="#1486A5" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"></path></svg></span><span style="background: #FFFFFF; border: 1px dashed #1486A5; color: #0D5A70; border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 600; letter-spacing: 0.06em">EXEMPLO</span></div>
+            <blockquote style="margin: 0; font-size: 16px; line-height: 1.55; color: #0F2E38">“Pontualidade, consultório confortável e um médico que realmente escuta.”</blockquote>
+            <figcaption style="margin-top: auto; display: flex; align-items: center; gap: 10px"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 700">F</span><span style="display: flex; flex-direction: column; font-size: 14px"><strong style="font-family: Sora, sans-serif">Nome do paciente</strong><span style="color: #3F5F68; font-size: 13px">Avaliação do Google</span></span></figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 DÚVIDAS: linha do tempo -->
+  <section id="duvidas" style="max-width: 1232px; margin: 0 auto; padding: 0 16px 40px">
+    <div style="display: flex; flex-wrap: wrap; gap: 48px; padding: 0 16px">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #0D5A70; font-weight: 600">08 · Dúvidas</span>
+        <h2 class="h2-44" style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 700">Perguntas frequentes</h2>
+        <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3F5F68">Não achou sua dúvida? <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="color: #0D5A70; font-weight: 600">Fale pelo WhatsApp</a>.</p>
+      </div>
+      <div style="flex: 2 1 600px; display: flex; flex-direction: column; gap: 14px">
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="height: 40px"></span><span style="width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #C2DFD8; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <div style="flex: 1; background: #0D5A70; border-radius: 32px; padding: 48px 52px 52px; display: flex; flex-direction: column; gap: 10px">
+            <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2DFD8; font-weight: 600">Pergunta 1</span>
+            <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; color: #FFFFFF">Como é a consulta?</span>
+            <span style="font-size: 14px; color: #C2DFD8">(a dúvida mais comum)</span>
+          </div>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <div style="flex: 1; background: #C2DFD8; border-radius: 24px; padding: 24px 32px; font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: -0.01em">Sem pressa: escuta atenta, exame neurológico completo e explicação de cada passo.</div>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <div style="flex: 1; background: #C2DFD8; border-radius: 24px; padding: 24px 32px; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.35; letter-spacing: -0.01em"><span>Agende pelo WhatsApp e leve seus exames e receitas anteriores.</span><a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa aria-label="Agendar consulta" style="width: 44px; height: 44px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center; flex: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <details class="faq" style="flex: 1; background: #0D5A70; border-radius: 24px; color: #FFFFFF"><summary style="padding: 22px 22px 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; list-style: none"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; color: #FFFFFF">Quando procurar avaliação para distúrbios do movimento?</span><span class="faq-plus" aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex: none">+</span></summary><p style="margin: 0; padding: 0 32px 22px; font-size: 15px; line-height: 1.6; color: #D9ECE8">Vale agendar se você percebe tremor nas mãos ou na cabeça, lentidão nos movimentos, rigidez, contrações involuntárias, repuxar de um lado do rosto ou alterações na marcha e no equilíbrio.</p></details>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <details class="faq" style="flex: 1; background: #0D5A70; border-radius: 24px; color: #FFFFFF"><summary style="padding: 22px 22px 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; list-style: none"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; color: #FFFFFF">Atende convênio?<br><span style="font-family: Inter, sans-serif; font-weight: 400; font-size: 15px; color: #C2DFD8">Não. O atendimento é particular, com reembolso pelo seu plano de saúde.</span></span><span class="faq-plus" aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex: none">+</span></summary><p style="margin: 0; padding: 0 32px 22px; font-size: 15px; line-height: 1.6; color: #D9ECE8">O atendimento é particular. Confira com o seu plano as regras e os documentos para o reembolso.</p></details>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <details class="faq" style="flex: 1; background: #0D5A70; border-radius: 24px; color: #FFFFFF"><summary style="padding: 22px 22px 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; list-style: none"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; color: #FFFFFF">Quais condições o Dr. Tácio trata?</span><span class="faq-plus" aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex: none">+</span></summary><p style="margin: 0; padding: 0 32px 22px; font-size: 15px; line-height: 1.6; color: #D9ECE8">Atende consultas de neurologia geral para qualquer queixa neurológica, como dor de cabeça, AVC e queixas de memória. Também é especialista em distúrbios do movimento: Doença de Parkinson, tremores, distonia e espasmo hemifacial.</p></details>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span></div>
+          <details class="faq" style="flex: 1; background: #0D5A70; border-radius: 24px; color: #FFFFFF"><summary style="padding: 22px 22px 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; list-style: none"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; color: #FFFFFF">Para que serve a toxina botulínica na neurologia?</span><span class="faq-plus" aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex: none">+</span></summary><p style="margin: 0; padding: 0 32px 22px; font-size: 15px; line-height: 1.6; color: #D9ECE8">Ela reduz contrações musculares involuntárias. É indicada em casos como distonia e espasmo hemifacial.</p></details>
+        </div>
+        <div class="faq-row" style="display: flex; gap: 28px; align-items: stretch">
+          <div aria-hidden="true" style="width: 32px; flex: none; display: flex; flex-direction: column; align-items: center"><span style="flex: 1; width: 2px; background: #0F2E38; border-radius: 1px; min-height: 8px"></span><span style="width: 18px; height: 18px; box-sizing: border-box; border-radius: 50%; border: 3px solid #0F2E38; background: #FFFFFF; flex: none; margin: 6px 0"></span><span style="flex: 1"></span></div>
+          <details class="faq" style="flex: 1; background: #0D5A70; border-radius: 24px; color: #FFFFFF"><summary style="padding: 22px 22px 22px 32px; display: flex; align-items: center; justify-content: space-between; gap: 14px; cursor: pointer; list-style: none"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; color: #FFFFFF">O que é a programação de DBS?</span><span class="faq-plus" aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex: none">+</span></summary><p style="margin: 0; padding: 0 32px 22px; font-size: 15px; line-height: 1.6; color: #D9ECE8">DBS é a estimulação cerebral profunda. A programação ajusta os parâmetros do estimulador para controlar melhor os sintomas ao longo do tratamento.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 BLOG -->
+  <section id="blog" style="max-width: 1232px; margin: 0 auto; padding: 8px 16px 32px; display: flex; flex-direction: column; gap: 32px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 0 16px">
+      <div style="display: flex; flex-direction: column; gap: 12px">
+        <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600; color: #0D5A70">09 · Blog</span>
+        <h2 class="h2-44" style="margin: 0; font-family: Sora, sans-serif; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 700">Neurologia explicada</h2>
+        <p style="margin: 0; max-width: 520px; font-size: 16px; line-height: 1.55; color: #3F5F68">Informação clara sobre condições neurológicas, para você chegar à consulta com menos dúvidas.</p>
+      </div>
+      <a href="artigos/tremor-nas-maos-parkinson.html" style="border: 1.5px solid #0D5A70; color: #0D5A70; text-decoration: none; font-weight: 600; font-size: 15px; padding: 14px 24px; border-radius: 999px">Ler o primeiro artigo →</a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <a href="artigos/tremor-nas-maos-parkinson.html" class="blog-feat lift" style="flex: 1 1 480px; position: relative; background: #0D5A70; border-radius: 36px; padding: 14px; color: #FFFFFF; text-decoration: none; display: flex; flex-direction: column">
+        <img src="assets/composicao-03.jpg" alt="Mãos de idoso apoiadas em uma bengala" style="width: 100%; aspect-ratio: 2 / 1; border-radius: 26px; background: #1486A5; display: block; object-fit: cover">
+        <div style="padding: 26px 22px 18px; display: flex; flex-direction: column; gap: 12px">
+          <span style="align-self: flex-start; background: #C2DFD8; color: #0D5A70; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.04em">Parkinson</span>
+          <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 30px; line-height: 1.12; letter-spacing: -0.03em">Tremor nas mãos: quando pode ser sinal de Parkinson?</span>
+          <span style="font-size: 16px; line-height: 1.55; color: #D9ECE8">Entenda as diferenças entre os tipos de tremor e quando vale procurar um neurologista.</span>
+          <span style="margin-top: 6px; display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px"><span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #C2DFD8; color: #0D5A70; display: flex; align-items: center; justify-content: center">↗</span>Ler artigo</span>
+        </div>
+      </a>
+      <div class="blog-side" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+        <a href="artigos/toxina-botulinica-neurologia.html" class="blog-row lift" style="display: flex; gap: 20px; align-items: stretch; background: #EEF6F4; border-radius: 28px; padding: 14px; color: #0F2E38; text-decoration: none">
+          <img src="assets/composicao-10.jpg" alt="Pescoço e ombro de uma mulher" class="blog-thumb" style="width: 190px; flex: none; aspect-ratio: 1 / 1; border-radius: 20px; background: #C2DFD8; display: block; object-fit: cover">
+          <div style="display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 8px 0">
+            <span style="align-self: flex-start; background: #FFFFFF; color: #0D5A70; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.04em">Tratamentos</span>
+            <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.2; letter-spacing: -0.02em">Toxina botulínica na neurologia: para que serve</span>
+            <span style="font-size: 14px; line-height: 1.5; color: #3F5F68">Como a aplicação ajuda em distonias, espasmo hemifacial, tremores e cefaleia.</span>
+            <span style="margin-top: auto; font-weight: 600; font-size: 14px; color: #0D5A70">Ler artigo →</span>
+          </div>
+        </a>
+        <a href="artigos/dbs-estimulacao-cerebral-profunda.html" class="blog-row lift" style="display: flex; gap: 20px; align-items: stretch; background: #EEF6F4; border-radius: 28px; padding: 14px; color: #0F2E38; text-decoration: none">
+          <img src="assets/composicao-12.jpg" alt="Ressonância magnética do cérebro" class="blog-thumb" style="width: 190px; flex: none; aspect-ratio: 1 / 1; border-radius: 20px; background: #C2DFD8; display: block; object-fit: cover">
+          <div style="display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 8px 0">
+            <span style="align-self: flex-start; background: #FFFFFF; color: #0D5A70; border-radius: 999px; padding: 6px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.04em">Terapias avançadas</span>
+            <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.2; letter-spacing: -0.02em">DBS: como funciona a estimulação cerebral profunda</span>
+            <span style="font-size: 14px; line-height: 1.5; color: #3F5F68">O que é o estimulador e por que a programação faz diferença no resultado.</span>
+            <span style="margin-top: auto; font-weight: 600; font-size: 14px; color: #0D5A70">Ler artigo →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 CHAMADA FINAL: card com mordida -->
+  <section id="contato" style="padding: 64px 16px 56px; display: flex; justify-content: center">
+    <div style="position: relative; width: 100%; max-width: 620px; background: #0D5A70; border-radius: 56px; padding: 96px 40px 52px; box-sizing: border-box; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px">
+      <div aria-hidden="true" style="position: absolute; top: -54px; left: 50%; transform: translateX(-50%); width: 108px; height: 108px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><span style="width: 78px; height: 78px; border-radius: 50%; background: #1486A5; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 34px">+</span></div>
+      <span style="font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #C2DFD8; font-weight: 600">10 · Chamada final</span>
+      <h2 style="margin: 0; font-family: Sora, sans-serif; font-size: 40px; line-height: 1.1; letter-spacing: -0.03em; font-weight: 700; color: #FFFFFF">Agende sua <span style="color: #C2DFD8">avaliação</span></h2>
+      <p style="margin: 0; font-size: 17px; color: #D9ECE8">Fale direto pelo WhatsApp e escolha o melhor horário.</p>
+      <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="margin-top: 12px; display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #0D5A70; text-decoration: none; font-weight: 600; font-size: 16px; padding: 8px 24px 8px 8px; border-radius: 999px">
+        <span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 50%; background: #0D5A70; color: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.1 1.8.9-.4 1.6c-3.6.4-7.3-3.3-6.9-6.9l1.6-.4.9 1.8z"></path></svg></span>Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- RODAPÉ: moldura com recorte do logo -->
+  <footer style="padding: 0 16px 16px">
+    <div style="position: relative; background: #0F2E38; border-radius: 40px; color: #C2DFD8">
+      <div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); background: #FFFFFF; border-radius: 0 0 28px 28px; padding: 6px 28px 14px">
+        <div style="position: absolute; top: 0; left: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 0 100%, transparent 27.5px, #FFFFFF 28px)"></div>
+        <div style="position: absolute; top: 0; right: -28px; width: 28px; height: 28px; background: radial-gradient(circle at 100% 100%, transparent 27.5px, #FFFFFF 28px)"></div>
+        <img src="assets/logo-tc.png" alt="Monograma TC" style="display: block; width: 52px; height: 52px; object-fit: contain">
+      </div>
+      <div style="max-width: 1200px; margin: 0 auto; padding: 120px 48px 0; box-sizing: border-box">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; padding-bottom: 48px; font-size: 15px; line-height: 1.7">
+          <div style="display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+            <span style="font-family: Sora, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em; color: #FFFFFF">Dr. Tácio Coradine</span>
+            <span style="line-height: 1.5">Neurologista<br>Distúrbios do Movimento</span>
+            <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="margin-top: 6px; display: flex; align-items: center; gap: 10px; background: #C2DFD8; color: #0F2E38; text-decoration: none; font-weight: 600; font-size: 14px; padding: 6px 18px 6px 6px; border-radius: 999px"><span aria-hidden="true" style="width: 34px; height: 34px; border-radius: 50%; background: #0F2E38; color: #C2DFD8; display: flex; align-items: center; justify-content: center"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.1 1.8.9-.4 1.6c-3.6.4-7.3-3.3-6.9-6.9l1.6-.4.9 1.8z"></path></svg></span>Agendar pelo WhatsApp</a>
+          </div>
+          <nav aria-label="Rodapé" style="display: flex; flex-direction: column; gap: 6px">
+            <span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #8FB8AF; font-weight: 600; margin-bottom: 6px">Navegação</span>
+            <a href="#sobre" style="color: #C2DFD8; text-decoration: none">Sobre</a>
+            <a href="#tratamentos" style="color: #C2DFD8; text-decoration: none">Tratamentos</a>
+            <a href="#disturbios" style="color: #C2DFD8; text-decoration: none">Distúrbios do movimento</a>
+            <a href="#consultorio" style="color: #C2DFD8; text-decoration: none">Consultório</a>
+            <a href="#duvidas" style="color: #C2DFD8; text-decoration: none">Dúvidas</a>
+            <a href="#blog" style="color: #C2DFD8; text-decoration: none">Blog</a>
+          </nav>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #8FB8AF; font-weight: 600; margin-bottom: 6px">Atendimento</span>
+            <span style="line-height: 1.55">Clínica Clinovi<br>Av. Paulista, 1048, 18º andar<br>Bela Vista, São Paulo · SP</span>
+            <span style="margin-top: 8px; color: #FFFFFF">Seg a sex · 08h às 19h</span><span style="font-size: 13px">Sábados sob demanda</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <span style="font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #8FB8AF; font-weight: 600; margin-bottom: 6px">Contato</span>
+            <a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa style="color: #FFFFFF; text-decoration: none">WhatsApp da clínica</a>
+            <a href="mailto:tacio_coradine@hotmail.com" style="color: #FFFFFF; text-decoration: none">tacio_coradine@hotmail.com</a>
+            <span style="font-size: 13px; line-height: 1.5">E-mail para colegas: encaminhamentos e contato direto.</span>
+          </div>
+        </div>
+        <div style="border-top: 1px solid rgba(194, 223, 216, 0.2); padding: 22px 0 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 13px; color: #8FB8AF">
+          <span>© 2026 Dr. Tácio Coradine. Todos os direitos reservados.</span>
+          <span>Responsável técnico: Dr. Tácio Luis Cavalcante Coradine · CRM-SP 211495 · RQE 127256</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</main>
+<a href="https://wa.me/5511900000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20T%C3%A1cio%20Coradine." target="_blank" rel="noopener" data-wa class="wa-float" aria-label="Agendar pelo WhatsApp">
+  <span class="wa-ring" aria-hidden="true"></span>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.1 1.8.9-.4 1.6c-3.6.4-7.3-3.3-6.9-6.9l1.6-.4.9 1.8z"></path></svg>
+  <span class="wa-label">Agendar pelo WhatsApp</span>
+</a>
+<script>
+(function(){
+  var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+  if(!b||!m)return;
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});
+  m.addEventListener('click',function(e){if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+})();
+</script>
+<script>
+/* Número do WhatsApp: troque só aqui (DDI + DDD + número, sem espaços) */
+var WHATSAPP = '5511900000000';
+var WHATSAPP_MSG = 'Olá! Gostaria de agendar uma consulta com o Dr. Tácio Coradine.';
+(function(){
+  var url = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(WHATSAPP_MSG);
+  document.querySelectorAll('[data-wa]').forEach(function(a){ a.href = url; });
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* revelar ao rolar */
+  var sel = 'main section:not(.hero) h2, main section:not(.hero) h2 + p, .quad > *, .sub3 > *, .cond-grid > *, .faq-row, .blog-row, .lift, #blog > div > a, .steps-head, footer > div';
+  var els = Array.prototype.slice.call(document.querySelectorAll(sel)).filter(function(el){ return !el.closest('.step') && !el.closest('.rev-track'); });
+  if (!reduce && 'IntersectionObserver' in window) {
+    els.forEach(function(el){
+      var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      el.style.setProperty('--d', Math.min(sib, 6) * 0.07 + 's');
+      el.classList.add('rv');
+    });
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  /* seção 5: trava na tela e cada card sobe e cobre o anterior no mesmo lugar */
+  var sec = document.querySelector('.steps-sec'), steps = Array.prototype.slice.call(document.querySelectorAll('.step')), dots = document.querySelectorAll('.steps-dots span');
+  if (sec && steps.length && !reduce) {
+    document.documentElement.classList.add('js-steps');
+    var n = steps.length;
+    steps.forEach(function(st, i){ st.style.zIndex = i + 1; });
+    var pin = sec.querySelector('.steps-pin');
+    function size(){
+      var h = pin.offsetHeight, vh = window.innerHeight;
+      pin.style.top = Math.max(12, (vh - h) / 2) + 'px';
+      sec.style.height = (h + (n - 1) * 0.6 * vh) + 'px';
+    }
+    size();
+    function stack(){
+      var r = sec.getBoundingClientRect(), top0 = parseFloat(pin.style.top) || 0, total = sec.offsetHeight - pin.offsetHeight;
+      var p = Math.min(1, Math.max(0, (top0 - r.top) / total)) * (n - 1);
+      steps.forEach(function(st, i){
+        var t = i === 0 ? 1 : Math.min(1, Math.max(0, p - (i - 1)));
+        var e = 1 - Math.pow(1 - t, 3);
+        var under = Math.min(1, Math.max(0, p - i));
+        st.style.transform = 'translate3d(0,' + ((1 - e) * 105) + '%,0) scale(' + (1 - under * 0.06) + ')';
+        st.style.filter = 'brightness(' + (1 - under * 0.15) + ')';
+      });
+      var active = Math.min(n - 1, Math.round(p));
+      for (var d = 0; d < dots.length; d++) dots[d].classList.toggle('on', d === active);
+    }
+    var ticking = false;
+    window.addEventListener('scroll', function(){ if (!ticking) { ticking = true; requestAnimationFrame(function(){ stack(); ticking = false; }); } }, { passive: true });
+    window.addEventListener('resize', function(){ size(); stack(); });
+    stack();
+  } else if (dots[0]) { dots[0].classList.add('on'); }
+
+  /* carrossel de avaliações: loop contínuo, arrastável com mouse ou dedo */
+  var vp = document.querySelector('.rev-viewport'), tr = document.querySelector('.rev-track');
+  if (vp && tr) {
+    var x = 0, speed = reduce ? 0 : 0.45, hover = false, drag = false, sx = 0, so = 0, half = 0, last = 0, vel = 0;
+    function measure(){ half = tr.scrollWidth / 2; }
+    measure(); window.addEventListener('resize', measure);
+    function wrap(){ if (half) { while (x <= -half) x += half; while (x > 0) x -= half; } }
+    function frame(){
+      if (!drag) { x += hover ? vel : (vel - speed); vel *= 0.94; }
+      wrap(); tr.style.transform = 'translate3d(' + x + 'px,0,0)';
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+    vp.addEventListener('pointerenter', function(e){ if (e.pointerType === 'mouse') hover = true; });
+    vp.addEventListener('pointerleave', function(){ hover = false; });
+    vp.addEventListener('pointerdown', function(e){ drag = true; sx = e.clientX; so = x; last = e.clientX; vel = 0; vp.classList.add('drag'); vp.setPointerCapture(e.pointerId); });
+    vp.addEventListener('pointermove', function(e){ if (!drag) return; x = so + (e.clientX - sx); vel = e.clientX - last; last = e.clientX; });
+    function end(){ drag = false; vp.classList.remove('drag'); }
+    vp.addEventListener('pointerup', end); vp.addEventListener('pointercancel', end);
+  }
+})();
+</script>
+</body>
+</html>

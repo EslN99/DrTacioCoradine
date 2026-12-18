@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Tácio Coradine · Neurologista</title>
+<meta name="description" content="Dr. Tácio Coradine, neurologista com fellow em Distúrbios do Movimento. Agende pelo WhatsApp. Av. Paulista, São Paulo.">
+<link rel="icon" href="assets/logo-tc.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#EEF6F4;color:#0F2E38;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:3px solid #1486A5;outline-offset:3px}
+.wrap{max-width:480px;margin:0 auto;padding:12px 12px 28px;display:flex;flex-direction:column;gap:12px}
+.card{position:relative;background:#0D5A70;border-radius:36px;overflow:hidden;color:#FFFFFF}
+.brain{position:absolute;right:-120px;top:40px;width:420px;opacity:.18;pointer-events:none}
+.notch{position:absolute;top:0;left:50%;transform:translateX(-50%);background:#EEF6F4;border-radius:0 0 26px 26px;padding:6px 26px 12px;z-index:2}
+.notch::before,.notch::after{content:"";position:absolute;top:0;width:24px;height:24px}
+.notch::before{left:-24px;background:radial-gradient(circle at 0 100%,transparent 23.5px,#EEF6F4 24px)}
+.notch::after{right:-24px;background:radial-gradient(circle at 100% 100%,transparent 23.5px,#EEF6F4 24px)}
+.notch img{display:block;width:46px;height:46px;object-fit:contain}
+.head{position:relative;padding:92px 24px 26px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.photo{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:5px solid #C2DFD8;background:#C2DFD8}
+.tag{border:1.5px solid rgba(194,223,216,.55);border-radius:999px;padding:6px 14px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#C2DFD8}
+h1{margin:4px 0 0;font-family:Sora,sans-serif;font-weight:800;font-size:32px;line-height:1.05;letter-spacing:-.035em}
+.sub{margin:0;font-size:15.5px;line-height:1.5;color:#D9ECE8}
+.crm{font-size:12.5px;color:#C2DFD8;letter-spacing:.02em}
+.wa{margin-top:10px;align-self:stretch;display:flex;align-items:center;gap:12px;background:#FFFFFF;color:#0D5A70;text-decoration:none;padding:8px;border-radius:999px;box-shadow:0 10px 26px rgba(15,46,56,.22);transition:transform .25s ease,box-shadow .25s ease}
+.wa .wa-ic{width:44px;height:44px;border-radius:50%;background:#0D5A70;color:#FFFFFF;display:flex;align-items:center;justify-content:center;flex:none}
+.wa .wa-tx{flex:1;display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.15}
+.wa .wa-tx strong{font-family:Sora,sans-serif;font-weight:700;font-size:15.5px;letter-spacing:-.02em;white-space:nowrap}
+.wa .wa-tx small{white-space:nowrap;font-size:12.5px;color:#3F5F68;margin-top:3px}
+.wa .wa-go{width:36px;height:36px;border-radius:50%;background:#C2DFD8;color:#0D5A70;display:flex;align-items:center;justify-content:center;flex:none;transition:transform .25s ease}
+.wa:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(15,46,56,.28)}
+.wa:hover .wa-go{transform:translateX(2px)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:4px}
+.chips span{background:rgba(194,223,216,.16);color:#D9ECE8;border-radius:999px;padding:6px 12px;font-size:12.5px}
+.lk{display:flex;align-items:center;gap:14px;background:#FFFFFF;border-radius:24px;padding:12px 12px 12px 12px;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease}
+.lk:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(15,46,56,.10)}
+.lk-ic{width:48px;height:48px;border-radius:16px;background:#C2DFD8;color:#0D5A70;display:flex;align-items:center;justify-content:center;flex:none}
+.lk-tx{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.lk-tx strong{font-family:Sora,sans-serif;font-weight:700;font-size:16px;letter-spacing:-.02em}
+.lk-tx small{font-size:13px;color:#3F5F68}
+.lk-go{width:38px;height:38px;border-radius:50%;background:#0D5A70;color:#FFFFFF;display:flex;align-items:center;justify-content:center;flex:none}
+.box{background:#FFFFFF;border-radius:28px;padding:20px 14px 14px}
+.box h2{margin:0 0 10px 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#0D5A70}
+.art{display:flex;align-items:center;gap:12px;padding:8px;border-radius:18px;text-decoration:none;transition:background .25s}
+.art:hover{background:#EEF6F4}
+.art img{width:60px;height:60px;border-radius:14px;object-fit:cover;flex:none}
+.art span{font-family:Sora,sans-serif;font-weight:600;font-size:14.5px;line-height:1.3;letter-spacing:-.01em}
+.art small{display:block;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:#1486A5;margin-bottom:3px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.info div{background:#C2DFD8;border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:1.45;color:#2E4E57}
+.info strong{font-family:Sora,sans-serif;font-size:15px;color:#0F2E38}
+.info small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#0D5A70}
+footer{text-align:center;font-size:12px;color:#3F5F68;padding:8px 0 4px}
+.rv{opacity:0;transform:translateY(16px);animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.rv{animation:none;opacity:1;transform:none}}
+@media (max-width:370px){.wa .wa-go{display:none}.wa{padding-right:20px}}
+@media (max-width:360px){h1{font-size:28px}.info{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="card rv">
+    <img class="brain" src="assets/cerebro.png" alt="" aria-hidden="true">
+    <div class="notch"><img src="assets/logo-tc.png" alt="Monograma TC"></div>
+    <div class="head">
+      <img class="photo" src="assets/dr-tacio-hero.jpg" alt="Dr. Tácio Coradine">
+      <span class="tag">Neurologista · São Paulo</span>
+      <h1>Dr. Tácio Coradine</h1>
+      <p class="sub">Neurologia geral e Distúrbios do Movimento. Consulta sem pressa, com tempo para ouvir você.</p>
+      <span class="crm">CRM-SP 211495 · RQE 127256</span>
+      <div class="chips"><span>Fellow UNIFESP</span><span>Parkinson</span><span>Tremores</span><span>Toxina botulínica</span><span>DBS</span></div>
+      <a class="wa" href="https://wa.me/5511900000000" target="_blank" rel="noopener" data-wa><span class="wa-ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"></path><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.1 1.8.9-.4 1.6c-3.6.4-7.3-3.3-6.9-6.9l1.6-.4.9 1.8z"></path></svg></span><span class="wa-tx"><strong>Agendar pelo WhatsApp</strong><small>Contato direto com o médico</small></span><span class="wa-go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></a>
+    </div>
+  </section>
+  
+      <a class="lk rv" href="index.html"><span class="lk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18"></path><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"></path></svg></span><span class="lk-tx"><strong>Conheça o site</strong><small>Formação, tratamentos e consultório</small></span><span class="lk-go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></a>
+      <a class="lk rv" href="index.html#tratamentos"><span class="lk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3"></path><path d="M10 14v2a5 5 0 0 0 10 0v-3"></path><circle cx="20" cy="11" r="2"></circle></svg></span><span class="lk-tx"><strong>O que eu trato</strong><small>Consulta neurológica, Parkinson, tremores e mais</small></span><span class="lk-go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></a>
+      <a class="lk rv" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Paulista%2C+1048%2C+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener"><span class="lk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span><span class="lk-tx"><strong>Como chegar</strong><small>Av. Paulista, 1048, 18º andar</small></span><span class="lk-go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></a>
+      <a class="lk rv" href="mailto:tacio_coradine@hotmail.com"><span class="lk-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M4 7l8 6 8-6"></path></svg></span><span class="lk-tx"><strong>Contato para colegas</strong><small>Encaminhamentos e contato direto</small></span><span class="lk-go"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></span></a>
+  <section class="box rv">
+    <h2>Neurologia explicada</h2>
+        <a class="art" href="artigos/tremor-nas-maos-parkinson.html"><img src="assets/composicao-03.jpg" alt="Mãos de idoso apoiadas em uma bengala"><span><small>Parkinson</small>Tremor nas mãos: quando pode ser sinal de Parkinson?</span></a>
+        <a class="art" href="artigos/toxina-botulinica-neurologia.html"><img src="assets/composicao-10.jpg" alt="Pescoço e ombro de uma mulher"><span><small>Tratamentos</small>Toxina botulínica na neurologia: para que serve</span></a>
+        <a class="art" href="artigos/dbs-estimulacao-cerebral-profunda.html"><img src="assets/composicao-12.jpg" alt="Ressonância magnética do cérebro"><span><small>Terapias avançadas</small>DBS: como funciona a estimulação cerebral profunda</span></a>
+  </section>
+  <section class="info rv">
+    <div><small>Onde</small><strong>Clínica Clinovi</strong>Av. Paulista, 1048, 18º andar · Bela Vista</div>
+    <div><small>Quando</small><strong>Seg a sex</strong>08h às 19h<br>Sábados sob demanda</div>
+  </section>
+  <footer>Atendimento particular, com reembolso pelo plano de saúde.</footer>
+</main>
+<script>
+/* Número do WhatsApp: troque só aqui (DDI + DDD + número, sem espaços) */
+var WHATSAPP = '5511900000000';
+var WHATSAPP_MSG = 'Olá! Vim pelo Instagram e gostaria de agendar uma consulta com o Dr. Tácio Coradine.';
+document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(WHATSAPP_MSG);});
+document.querySelectorAll('.rv').forEach(function(e,i){e.style.animationDelay=(i*70)+'ms';});
+</script>
+</body>
+</html>
