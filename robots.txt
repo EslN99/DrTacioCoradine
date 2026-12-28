@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://esln99.github.io/DrTacioCoradine/sitemap.xml
+Sitemap: https://taciocoradine.com.br/sitemap.xml
